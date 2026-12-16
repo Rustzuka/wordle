@@ -21,11 +21,16 @@ fn main() {
 
     println!("User input: {}", input);
 
-    for letter in input.chars() {
-       if secret_word.contains(letter){
-        println!("CorrectLetter")
-       }
+   for (a, b) in input.chars().zip(secret_word.chars()){
+    if a == b {
+        println!("🟩")
+    } else if secret_word.contains(a) {
+        println!("🟨")
     }
+    else{
+        println!("⬜")
+    }
+   };
 
     if input == secret_word {
         println!("You win");
