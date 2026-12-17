@@ -34,7 +34,7 @@ for (a, b) in input.chars().zip(secret_word.chars()) {
         leftover.push(b);
     }
 }
-println!("{}", leftover);
+// println!("{}", leftover);
 
    for (a, b) in input.chars().zip(secret_word.chars()) {
     if a == b {
