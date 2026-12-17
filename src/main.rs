@@ -15,9 +15,15 @@ fn main() {
     
 
      let mut input = String::new();
-    println!("Please enter a word: ");
+    println!("Please enter a word or enter quit to exit: ");
     io::stdin().read_line(&mut input).expect("Failed to read line");
     let input = input.trim().to_lowercase();
+
+    if input == "quit" {
+        println!("You quit. The word was {}.", secret_word);
+        break;
+    }
+
     if input.len() != 5 {
         println!("Five letters required");
         continue;
